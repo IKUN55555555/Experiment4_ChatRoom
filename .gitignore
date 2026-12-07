@@ -1,0 +1,22 @@
+# Qt 构建产物
+build/
+*.o
+*.obj
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+Makefile
+Makefile.*
+*.pro.user
+*.pro.user.*
+
+# 部署的可执行文件与 Qt 运行库
+bin/
+
+# 报告与录制视频（作业提交用，不入库）
+*.docx
+*.mp4
+
+# 截图保留
+!screenshots/
